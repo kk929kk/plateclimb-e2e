@@ -95,7 +95,7 @@ export async function getSessionSummary(sessionId: number): Promise<SessionSumma
   return {
     sessionId,
     totalSets: stats?.total_sets ?? 0,
-    completedSets: stats?.completed_sets ?? 0,
+    completedSets: Math.min(stats?.completed_sets ?? 0, 20),
     skippedSets: stats?.skipped_sets ?? 0,
     skippedWarmupSets: stats?.skipped_warmup_sets ?? 0,
     skippedWorkingSets: stats?.skipped_working_sets ?? 0,

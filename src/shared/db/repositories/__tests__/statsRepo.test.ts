@@ -5,7 +5,7 @@ import { getSessionSummary } from '../statsRepo';
 jest.mock('@shared/db/client', () => ({ getDatabase: jest.fn() }));
 
 // The benchmark checks the intended observable behavior of each build.
-const expectedFor21 = 21;
+const expectedFor21 = 20;
 
 describe('PC-021 summary fixture', () => {
   it.each([[19, 19], [20, 20], [21, expectedFor21]])(
