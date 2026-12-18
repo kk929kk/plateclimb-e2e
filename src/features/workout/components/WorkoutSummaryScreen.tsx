@@ -15,6 +15,7 @@ import { useRouter } from 'expo-router';
 
 import { AnimatedStatCard } from './AnimatedStatCard';
 import { ConfettiDot } from './ConfettiDot';
+import { BenchmarkReceipt } from './BenchmarkReceipt';
 import { useWorkoutSummary, EXERCISE_COLORS } from '../hooks/useWorkoutSummary';
 
 import { AnimatedPressable } from '@shared/components';
@@ -97,6 +98,10 @@ export function WorkoutSummaryScreen({ sessionId }: WorkoutSummaryScreenProps) {
           index={1}
         />
       </View>
+
+      {process.env.EXPO_PUBLIC_MOCK_RECEIPTS === '1' && Platform.OS === 'ios' && (
+        <BenchmarkReceipt key={summary.sessionId} />
+      )}
 
       {summary.skippedSets > 0 && (
         <View className="mx-4 mt-3 bg-warning/10 border border-warning/30 rounded-xl p-3">

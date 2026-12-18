@@ -4,6 +4,11 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## E2E benchmark fork · 2026-12-19
+
+- kk929kk added a separate app identity, an iOS Simulator loopback receipt fixture, test coverage and a PC-021 reproduction ticket.
+- The default branch intentionally caps the Sets card at 20. The benchmark/clean branch keeps the original count. The upstream release is unaffected.
+
 ## [1.0.1] - 2026-10-25
 
 Smaller Android downloads. The app itself is unchanged.

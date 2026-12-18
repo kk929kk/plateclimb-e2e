@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "PlateClimb",
-    "slug": "plateclimb",
+    "name": "PlateClimb E2E",
+    "slug": "plateclimb-e2e",
     "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
     "backgroundColor": "#0A0A0F",
     "newArchEnabled": true,
-    "scheme": "plateclimb",
+    "scheme": "plateclimb-e2e",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -16,7 +16,10 @@
     },
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.likwiid.plateclimb",
+      "infoPlist": {
+        "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true }
+      },
+      "bundleIdentifier": "com.kk929kk.plateclimb.e2e",
       "backgroundColor": "#0A0A0F",
       "buildNumber": "1",
       "config": {
@@ -29,7 +32,7 @@
         "backgroundColor": "#0A0A0F"
       },
       "edgeToEdgeEnabled": true,
-      "package": "com.likwiid.plateclimb",
+      "package": "com.kk929kk.plateclimb.e2e",
       "versionCode": 2
     },
     "plugins": [

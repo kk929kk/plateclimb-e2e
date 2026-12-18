@@ -1,3 +1,15 @@
+# PlateClimb E2E
+
+**Independent test fork by kk929kk.** The default branch intentionally reproduces PC-021. Use the [clean control](https://github.com/kk929kk/plateclimb-e2e/tree/benchmark/clean) for comparison. Both variants use a dedicated app identifier and support an optional local mock for testing timeouts, HTTP errors and retries.
+
+[Build and run the benchmark](benchmark/README.md) · [Tester ticket](benchmark/PC-021.md) · [Upstream project](https://github.com/likwiid/plateclimb)
+
+Modified on 2026-12-19 under [GPL-3.0-or-later](LICENSE). The store listings and release downloads below refer to the original app. This fork is for testing only.
+
+---
+
+## Upstream README
+
 # PlateClimb
 
 **The Foundational Fitness protocol as a free, offline workout app for Android and iOS.**
